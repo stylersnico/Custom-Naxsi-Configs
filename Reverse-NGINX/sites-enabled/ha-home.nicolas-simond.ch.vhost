@@ -31,7 +31,7 @@ server {
     NaxsiLogFile /var/log/nginx/ha-home.nicolas-simond.ch/naxsi_error.log;
     limit_conn conn_ha 500;
 
-    include /usr/local/etc/nginx/naxsi/naxsi_denied.conf;
+    include /usr/local/etc/nginx/naxsi/naxsi_denied403.conf;
 
     proxy_buffering off;
 

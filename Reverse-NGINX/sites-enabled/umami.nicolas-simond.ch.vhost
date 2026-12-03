@@ -12,7 +12,7 @@ server {
     NaxsiLogFile /var/log/nginx/umami.nicolas-simond.ch/naxsi_error.log;
     limit_conn conn_umami 500;
 
-    include /usr/local/etc/nginx/naxsi/naxsi_denied.conf;
+    include /usr/local/etc/nginx/naxsi/naxsi_denied403.conf;
 
     # Umami is meant to be called cross-origin from any tracked site's
     # own domain, so this write-only, credential-less beacon endpoint
